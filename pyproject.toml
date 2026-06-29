@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qqmusic-audio-converter"
+version = "0.1.0"
+description = "Local QQ Music encrypted audio decoder and optional ffmpeg transcoder"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Local user" }]
+dependencies = []
+
+[project.scripts]
+qmac = "qqmusic_audio_converter.cli:main"
+qqmusic-convert = "qqmusic_audio_converter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

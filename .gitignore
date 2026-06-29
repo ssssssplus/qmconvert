@@ -1,0 +1,11 @@
+.idea/
+.venv/
+venv/
+.qmac/
+converted/
+__pycache__/
+*.py[cod]
+*.egg-info/
+src/*.egg-info/
+dist/
+build/
